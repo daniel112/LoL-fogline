@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * fogline design tokens. Change the look here, not in components:
+ * every colour, font and radius below feeds both shadcn's tokens and the app's own utilities
+ * (bg-surface, text-subtle, fill-signal, bg-role-jungle, ...).
+ * The app is dark only, so :root and .dark share values.
+ */
+:root,
+.dark {
+  /* Palette */
+  --fl-bg: #0d1117;
+  --fl-surface: #161b22;
+  --fl-surface-hover: #1a212b;
+  --fl-raised: #222a33;
+  --fl-line: #222a33;
+  --fl-line-strong: #2a333d;
+  --fl-line-hover: #3d4b5c;
+  --fl-text: #e6edf3;
+  --fl-text-soft: #c9d1d9;
+  --fl-text-subtle: #9aa6b2;
+  --fl-text-faint: #7d8896;
+  --fl-c9: #00aeef;
+  --fl-c9-hover: #33bef2;
+
+  /* Meaning */
+  --fl-side-blue: #58a6ff;
+  --fl-side-blue-text: #79b8ff;
+  --fl-side-red: #f85149;
+  --fl-side-red-text: #ff7b72;
+  --fl-win: var(--fl-side-blue);
+  --fl-loss: #f0883e;
+  --fl-signal: #f0883e; /* the scouted player / opponent emphasis */
+  --fl-invade: #d2a8ff;
+  --fl-fog: #aab8f5; /* Fog Reads: the app's lane-specific macro analyses (icon, switcher, tags) */
+  --fl-ward: #e3b341;
+  --fl-good: #3fb950;
+  --fl-neutral: #6e7681;
+  --fl-logo-tile: #e9edf1; /* behind team logos, so dark logos stay visible */
+  --fl-map-ground: #0f1a14;
+  --fl-map-dim: rgb(13 17 23 / 0.35); /* overlay on Riot's minimap so drawings stand out */
+  --fl-map-river: #16324a;
+
+  --fl-role-top: #3b4a6b;
+  --fl-role-jungle: #2f5a4a;
+  --fl-role-mid: #5a3f6b;
+  --fl-role-bot: #6b4a2f;
+  --fl-role-support: #2f5566;
+
+  /* shadcn tokens, mapped from the palette */
+  --background: var(--fl-bg);
+  --foreground: var(--fl-text);
+  --card: var(--fl-surface);
+  --card-foreground: var(--fl-text);
+  --popover: var(--fl-surface);
+  --popover-foreground: var(--fl-text);
+  --primary: var(--fl-c9);
+  --primary-foreground: var(--fl-bg);
+  --secondary: var(--fl-raised);
+  --secondary-foreground: var(--fl-text);
+  --muted: var(--fl-raised);
+  --muted-foreground: var(--fl-text-subtle);
+  --accent: var(--fl-raised);
+  --accent-foreground: var(--fl-text);
+  --destructive: var(--fl-side-red);
+  --border: var(--fl-line);
+  --input: var(--fl-line-strong);
+  --ring: var(--fl-side-blue);
+  --radius: 0.75rem;
+
+  --chart-1: var(--fl-side-blue);
+  --chart-2: var(--fl-signal);
+  --chart-3: var(--fl-invade);
+  --chart-4: var(--fl-neutral);
+  --chart-5: var(--fl-good);
+  --sidebar: var(--fl-surface);
+  --sidebar-foreground: var(--fl-text);
+  --sidebar-primary: var(--fl-c9);
+  --sidebar-primary-foreground: var(--fl-bg);
+  --sidebar-accent: var(--fl-raised);
+  --sidebar-accent-foreground: var(--fl-text);
+  --sidebar-border: var(--fl-line);
+  --sidebar-ring: var(--fl-side-blue);
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-heading: "Space Grotesk Variable", "Inter Variable", sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.2);
+  --radius-2xl: calc(var(--radius) * 1.4);
+  --radius-3xl: calc(var(--radius) * 2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* App utilities: bg-surface, border-line-strong, text-subtle, fill-signal, ... */
+  --color-surface: var(--fl-surface);
+  --color-surface-hover: var(--fl-surface-hover);
+  --color-raised: var(--fl-raised);
+  --color-line: var(--fl-line);
+  --color-line-strong: var(--fl-line-strong);
+  --color-line-hover: var(--fl-line-hover);
+  --color-soft: var(--fl-text-soft);
+  --color-subtle: var(--fl-text-subtle);
+  --color-faint: var(--fl-text-faint);
+  --color-c9: var(--fl-c9);
+  --color-c9-hover: var(--fl-c9-hover);
+  --color-side-blue: var(--fl-side-blue);
+  --color-side-blue-text: var(--fl-side-blue-text);
+  --color-side-red: var(--fl-side-red);
+  --color-side-red-text: var(--fl-side-red-text);
+  --color-win: var(--fl-win);
+  --color-loss: var(--fl-loss);
+  --color-signal: var(--fl-signal);
+  --color-invade: var(--fl-invade);
+  --color-fog: var(--fl-fog);
+  --color-ward: var(--fl-ward);
+  --color-good: var(--fl-good);
+  --color-neutral: var(--fl-neutral);
+  --color-logo-tile: var(--fl-logo-tile);
+  --color-map-ground: var(--fl-map-ground);
+  --color-map-river: var(--fl-map-river);
+  --color-role-top: var(--fl-role-top);
+  --color-role-jungle: var(--fl-role-jungle);
+  --color-role-mid: var(--fl-role-mid);
+  --color-role-bot: var(--fl-role-bot);
+  --color-role-support: var(--fl-role-support);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  h1, h2, h3 {
+    @apply font-heading;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Small uppercase label used above stats and lists */
+@utility eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fl-text-subtle);
+}
+
+/* Slow pan on the splash art in the Fog Read page header (PlayerHero). */
+@keyframes fl-kenburns { from { transform: scale(1.04) translateX(0); } to { transform: scale(1.1) translateX(-1.5%); } }
+.fl-kenburns { animation: fl-kenburns 24s ease-in-out infinite alternate; }
+/* A soft ring that breathes out from a button to invite a click (e.g. the Fog Read banner's "Why?"). */
+@keyframes fl-nudge {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--fl-fog) 55%, transparent); }
+  65%, 100% { box-shadow: 0 0 0 10px color-mix(in srgb, var(--fl-fog) 0%, transparent); }
+}
+.fl-nudge { animation: fl-nudge 2.6s ease-out infinite; }
+.fl-nudge:hover, .fl-nudge:focus-visible { animation: none; }
+@media (prefers-reduced-motion: reduce) { .fl-kenburns, .fl-nudge { animation: none; } }

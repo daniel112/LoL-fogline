@@ -1,0 +1,17 @@
+# Keep the build context to what the web build needs. web/public/data/ (the export) is included on purpose.
+**/node_modules
+**/dist
+**/*.tsbuildinfo
+.git
+.claude
+.firebase
+.DS_Store
+generated
+pipeline
+brand
+docs
+stl-hackathon-2026-grid-starter
+
+# Secrets: never send them to the Docker daemon.
+.env
+.env.*

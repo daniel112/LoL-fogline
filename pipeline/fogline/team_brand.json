@@ -1,0 +1,401 @@
+{
+ "_about": "Official team logos (LoL Esports team data, static.lolesports.com) and a brand colour per team, for team banners. colorBasis 'logo' = the logo's main colour; 'hand' = picked by hand because the logo is black, white or many-coloured. logo: how to draw it on the colour ('white', 'black' or 'original'). Built 2026-12-09; not GRID data.",
+ "teams": {
+  "4035": {
+   "name": "BNK FearX",
+   "lolesportsSlug": "fearx",
+   "lolesportsName": "BNK FEARX",
+   "logoUrl": "https://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+   "color": "#B8900A",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "3483": {
+   "name": "DN FREECS",
+   "lolesportsSlug": "kwangdong-freecs",
+   "lolesportsName": "DN SOOPers",
+   "logoUrl": "https://static.lolesports.com/teams/1767340467921_DN_SOOPerslogo_profile.webp",
+   "color": "#0B51F1",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "48179": {
+   "name": "Dplus KIA",
+   "lolesportsSlug": "dwg-kia",
+   "lolesportsName": "Dplus KIA",
+   "logoUrl": "https://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+   "color": "#161616",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47961": {
+   "name": "DRX",
+   "lolesportsSlug": "drx",
+   "lolesportsName": "KIWOOM DRX",
+   "logoUrl": "https://static.lolesports.com/teams/1774247803537_horizontal_EN_Wh.png",
+   "color": "#2B4FD6",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47558": {
+   "name": "Gen.G Esports",
+   "lolesportsSlug": "geng",
+   "lolesportsName": "Gen.G Esports",
+   "logoUrl": "https://static.lolesports.com/teams/1773829250929_GENGLOGO_GOLD.png",
+   "color": "#A88A4F",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "406": {
+   "name": "Hanwha Life Esports",
+   "lolesportsSlug": "hanwha-life-esports",
+   "lolesportsName": "Hanwha Life Esports",
+   "logoUrl": "https://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+   "color": "#F37321",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "407": {
+   "name": "KT Rolster",
+   "lolesportsSlug": "kt-rolster",
+   "lolesportsName": "kt Rolster",
+   "logoUrl": "https://static.lolesports.com/teams/kt_darkbackground.png",
+   "color": "#E3001B",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "52747": {
+   "name": "NONGSHIM RED FORCE",
+   "lolesportsSlug": "nongshim-redforce",
+   "lolesportsName": "NONGSHIM RED FORCE",
+   "logoUrl": "https://static.lolesports.com/teams/NSFullonDark.png",
+   "color": "#D82329",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "52817": {
+   "name": "OKSavingsBank BRION",
+   "lolesportsSlug": "fredit-brion",
+   "lolesportsName": "HANJIN BRION",
+   "logoUrl": "https://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+   "color": "#0F5A36",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "47494": {
+   "name": "T1",
+   "lolesportsSlug": "t1",
+   "lolesportsName": "T1",
+   "logoUrl": "https://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+   "color": "#E2012D",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47351": {
+   "name": "Cloud9 Kia",
+   "lolesportsSlug": "cloud9",
+   "lolesportsName": "Cloud9 Kia",
+   "logoUrl": "https://static.lolesports.com/teams/1736924120254_C9Kia_IconBlue_Transparent_2000x2000.png",
+   "color": "#00AFF1",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "57774": {
+   "name": "Cupid Esports",
+   "lolesportsSlug": "cupid-esports",
+   "lolesportsName": "Cupid Esports",
+   "logoUrl": "https://static.lolesports.com/teams/1783409729340_logocupid.jpg",
+   "color": "#F8B0B1",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "47499": {
+   "name": "Dignitas",
+   "lolesportsSlug": "dignitas",
+   "lolesportsName": "Dignitas",
+   "logoUrl": "https://static.lolesports.com/teams/DIG-FullonDark.png",
+   "color": "#161616",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "52416": {
+   "name": "Disguised",
+   "lolesportsSlug": "disguised",
+   "lolesportsName": "Disguised",
+   "logoUrl": "https://static.lolesports.com/teams/1731496922454_Disguised-Wordmark-Yellow-Main.png",
+   "color": "#F09B2E",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "340": {
+   "name": "FlyQuest",
+   "lolesportsSlug": "flyquest",
+   "lolesportsName": "FlyQuest",
+   "logoUrl": "https://static.lolesports.com/teams/flyquest-new-on-dark.png",
+   "color": "#02894B",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "46230": {
+   "name": "Fuego",
+   "lolesportsSlug": "fuego",
+   "lolesportsName": "FUEGO",
+   "logoUrl": "https://static.lolesports.com/teams/1711010140737_FUEGO-C.png",
+   "color": "#C2410C",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "54198": {
+   "name": "LYON",
+   "lolesportsSlug": "lyon-gaming",
+   "lolesportsName": "LYON",
+   "logoUrl": "https://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
+   "color": "#C7A279",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "20484": {
+   "name": "Maryville University",
+   "lolesportsSlug": "maryville-university",
+   "lolesportsName": "Maryville University",
+   "logoUrl": "https://static.lolesports.com/teams/1650398622565_200x200_MU_Logo-ThomasLaMarca.png",
+   "color": "#B52025",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "56389": {
+   "name": "Sentinels",
+   "lolesportsSlug": "sentinels",
+   "lolesportsName": "Sentinels",
+   "logoUrl": "https://static.lolesports.com/teams/1767769784669_Sentinels_2020_Icon.png",
+   "color": "#161616",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "53073": {
+   "name": "Shopify Rebellion",
+   "lolesportsSlug": "shopify-rebellion",
+   "lolesportsName": "Shopify Rebellion",
+   "logoUrl": "https://static.lolesports.com/teams/1701424227458_Teams204_Shopify_1632869404072.png",
+   "color": "#5E8E3E",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47363": {
+   "name": "Team Liquid Alienware",
+   "lolesportsSlug": "team-liquid",
+   "lolesportsName": "Team Liquid Alienware",
+   "logoUrl": "https://static.lolesports.com/teams/1769357207762_TLAlienware_Minimal_Bug-White.png",
+   "color": "#0C223F",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "46113": {
+   "name": "Zeu5 Esports",
+   "lolesportsSlug": "zeu5-bogota",
+   "lolesportsName": "Zeu5 Esports",
+   "logoUrl": "https://static.lolesports.com/teams/1742462885664_FULL_COLOR_FOR_DARK_BG7.png",
+   "color": "#00A6D6",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47376": {
+   "name": "Fnatic",
+   "lolesportsSlug": "fnatic",
+   "lolesportsName": "Fnatic",
+   "logoUrl": "https://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+   "color": "#FF5900",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "47380": {
+   "name": "G2 Esports",
+   "lolesportsSlug": "g2-esports",
+   "lolesportsName": "G2 Esports",
+   "logoUrl": "https://static.lolesports.com/teams/G2-FullonDark.png",
+   "color": "#E1251B",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "53168": {
+   "name": "GIANTX",
+   "lolesportsSlug": "giantx-lec",
+   "lolesportsName": "GIANTX",
+   "logoUrl": "https://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+   "color": "#0F2C5C",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "53165": {
+   "name": "Karmine Corp",
+   "lolesportsSlug": "karmine-corp",
+   "lolesportsName": "Karmine Corp",
+   "logoUrl": "https://static.lolesports.com/teams/1704714951336_KC.png",
+   "color": "#00B4E0",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "48007": {
+   "name": "Karmine Corp Blue",
+   "lolesportsSlug": "karmine-corp-blue",
+   "lolesportsName": "Karmine Corp Blue",
+   "logoUrl": "https://static.lolesports.com/teams/1765897112519_WHITE.png",
+   "color": "#0090C8",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "54398": {
+   "name": "Los Ratones",
+   "lolesportsSlug": "los-ratones",
+   "lolesportsName": "Los Ratones",
+   "logoUrl": "https://static.lolesports.com/teams/1736206905390_LR1.png",
+   "color": "#1C1C1C",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47619": {
+   "name": "Movistar KOI",
+   "lolesportsSlug": "mad-lions",
+   "lolesportsName": "Movistar KOI",
+   "logoUrl": "https://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+   "color": "#4C9EF0",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "55749": {
+   "name": "Natus Vincere",
+   "lolesportsSlug": "natus-vincere",
+   "lolesportsName": "Natus Vincere",
+   "logoUrl": "https://static.lolesports.com/teams/1752746833620_NAVI_FullColor.png",
+   "color": "#FFE500",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "106": {
+   "name": "Rogue",
+   "lolesportsSlug": "rogue",
+   "lolesportsName": "Rogue",
+   "logoUrl": "https://static.lolesports.com/teams/1705054928404_RGE.png",
+   "color": "#00B3FF",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "52661": {
+   "name": "Shifters",
+   "lolesportsSlug": "team-bds",
+   "lolesportsName": "Shifters",
+   "logoUrl": "https://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+   "color": "#7952B9",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "353": {
+   "name": "SK Gaming",
+   "lolesportsSlug": "sk-gaming",
+   "lolesportsName": "SK Gaming",
+   "logoUrl": "https://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+   "color": "#1C1C1C",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47435": {
+   "name": "Team Heretics",
+   "lolesportsSlug": "team-heretics-lec",
+   "lolesportsName": "Team Heretics",
+   "logoUrl": "https://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+   "color": "#B8901A",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "47370": {
+   "name": "Team Vitality",
+   "lolesportsSlug": "team-vitality",
+   "lolesportsName": "Team Vitality",
+   "logoUrl": "https://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+   "color": "#FFE100",
+   "logo": "black",
+   "colorBasis": "hand"
+  },
+  "47497": {
+   "name": "100 Thieves",
+   "lolesportsSlug": "100-thieves",
+   "lolesportsName": "100 Thieves",
+   "logoUrl": "https://static.lolesports.com/teams/1631819887423_100t-2021-worlds.png",
+   "color": "#EE3232",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "3389": {
+   "name": "Pain Gaming",
+   "lolesportsSlug": "pain-gaming",
+   "lolesportsName": "paiN Gaming",
+   "logoUrl": "https://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+   "color": "#D9202E",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "52573": {
+   "name": "RED Kalunga",
+   "lolesportsSlug": "red-kalunga",
+   "lolesportsName": "RED Kalunga",
+   "logoUrl": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+   "color": "#C8102E",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "48173": {
+   "name": "Vivo Keyd Stars",
+   "lolesportsSlug": "vivo-keyd",
+   "lolesportsName": "Keyd Stars",
+   "logoUrl": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+   "color": "#5C2A82",
+   "logo": "white",
+   "colorBasis": "logo"
+  },
+  "48070": {
+   "name": "Fluxo W7M",
+   "lolesportsSlug": "fluxo",
+   "lolesportsName": "Fluxo W7M",
+   "logoUrl": "https://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+   "color": "#AA1440",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "47389": {
+   "name": "FURIA",
+   "lolesportsSlug": "furia",
+   "lolesportsName": "FURIA",
+   "logoUrl": "https://static.lolesports.com/teams/FURIA---black.png",
+   "color": "#161616",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "54284": {
+   "name": "Isurus",
+   "lolesportsSlug": "isurus-estral",
+   "lolesportsName": "Isurus",
+   "logoUrl": "https://static.lolesports.com/teams/1758021026981_LogoColor.png",
+   "color": "#004AC2",
+   "logo": "original",
+   "colorBasis": "hand"
+  },
+  "47757": {
+   "name": "LEVIATÁN",
+   "lolesportsSlug": "leviatan-esports",
+   "lolesportsName": "LEVIATÁN",
+   "logoUrl": "https://static.lolesports.com/teams/1643795049372_LEV-CLAROWhite.png",
+   "color": "#1B2C6B",
+   "logo": "white",
+   "colorBasis": "hand"
+  },
+  "47960": {
+   "name": "LOUD",
+   "lolesportsSlug": "loud",
+   "lolesportsName": "LOUD",
+   "logoUrl": "https://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+   "color": "#13E000",
+   "logo": "black",
+   "colorBasis": "hand"
+  }
+ }
+}

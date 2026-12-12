@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "c9-hackathon"
+  },
+  "targets": {
+    "c9-hackathon": {
+      "hosting": {
+        "soloq": [
+          "c9-hackathon-fogline"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

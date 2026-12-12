@@ -1,0 +1,31 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+
+# Sky's The Limit 2026 hackathon data: licensed, must never be committed
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.csv
+*.parquet
+*.sqlite
+*.sqlite-*
+*.db
+*.duckdb
+# Anything derived from the data (scouting JSON, HTML reports, caches)
+generated/
+web/public/data/
+*_deepdive.html
+*_jungle.html
+# Team logos (teams' trademarks) and player photos copied in by `fogline web-export`
+web/public/team-logos/
+web/public/player-photos/
+web/public/map/
+web/public/champions/

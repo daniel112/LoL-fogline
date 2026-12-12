@@ -1,0 +1,12 @@
+{
+  "name": "fogline",
+  "private": true,
+  "type": "module",
+  "workspaces": ["web"],
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "dev": "npm run dev -w @fogline/web",
+    "build": "npm run build -w @fogline/web",
+    "check-data": "sh scripts/check-no-data.sh"
+  }
+}

@@ -1,0 +1,9 @@
+[project]
+name = "fogline"
+version = "0.1.0"
+description = "Macro scouting pipeline over GRID LoL event feeds"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+fogline = "fogline.cli:main"
